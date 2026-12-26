@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0b14">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./style.css">
+<title>Hebi — Life Console</title>
+</head>
+<body>
+<div class="atmosphere" aria-hidden="true"></div>
+<div class="layout">
+<aside class="rail">
+ <div class="identity"><div class="sigil">H</div><div><b>HEBI</b><small>LIFE CONSOLE</small></div></div>
+ <div class="railcaption">WORKSPACE</div>
+ <nav id="navigation"></nav>
+ <div class="railfoot"><span class="live-dot"></span> Local workspace <small>Private on this device</small></div>
+</aside>
+<main>
+ <header><div class="location"><span class="eyebrow">HEBI / CONSOLE</span><span id="location">Overview</span></div><button class="outline" id="transferTop">Transfer</button></header>
+ <div id="view" class="view"></div>
+</main>
+</div>
+<input id="pdfInput" type="file" accept="application/pdf,.pdf" hidden>
+<input id="bundleInput" type="file" accept=".json,.hebi,application/json" hidden>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="./config.js"></script>
+<script src="./app.js" type="module"></script>
+</body>
+</html>
